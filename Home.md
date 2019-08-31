@@ -1,5 +1,8 @@
-# Bienvenue sur le wiki de SlayersOnline-Utils-Unity !
+# Bienvenue sur le wiki de SlayersOnline-Documentation !
 
-L'objectif du projet, dans un premier temps, et de permettre l'importation et l'export de projet pour Slayers Online. Le projet est basé sur les travaux fait par @EchoSO sur le dépôt https://github.com/EchoSO/NLR
+L'objectif de ce repo est de proposer une documentation exhaustive des fichiers générer par l'éditeur du jeu **Slayers Online**. Je détaillerai dans ce wiki la façon de procéder pour récupérer les informations concernant les différents aspects du jeu. C'est à dire :
 
-Dans ce wiki vous trouverez toutes les informations vous permettant de contribuer au projet.
+- Les maps
+- Les événements
+- Les zones
+- etc...
