@@ -31,9 +31,9 @@ Ces fichiers sont codé comme suit :
 | 523         | J                   | Nom valeur variable serveur      | |
 | 523 + J + 1 | 777 - (523 + J + 1) | 0x00                             | |
 
-Chaque maps est donc décrite sur 777 octets, on peut donc connaître le nombre de map en calculant :
+Chaque maps est donc décrite sur 778 octets, on peut donc connaître le nombre de map en calculant :
 
-Soit X la taille du fichier .prj, alors X / 777 = Y, avec Y le nombre de map du projet.
+Soit X la taille du fichier .prj, alors X / 778 = Y, avec Y le nombre de map du projet.
 
 **Légende** :
 - départ : la position de départ du fichier en octet
