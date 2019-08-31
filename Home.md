@@ -6,3 +6,9 @@ L'objectif de ce repo est de proposer une documentation exhaustive des fichiers 
 - Les événements
 - Les zones
 - etc...
+
+Liens :
+
+- [Site officiel](https://www.slayersonline.net/)
+- [Wiki éditeur](http://ediwiki.slayersonline.net)
+- [Discord](https://discord.gg/3GMYK8U)
